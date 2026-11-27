@@ -34,16 +34,19 @@ Yuliana Calzados es un sistema web orientado a la venta de calzado femenino. Su 
 ## Instalación y ejecución
 
 1. Clonar el repositorio desde GitHub.
-2. Crear la base de datos `yuliana_calzados` en MySQL.
-3. Configurar las credenciales de MySQL en `src/main/resources/application.properties`.
-4. Abrir una terminal en la carpeta del proyecto.
-5. Ejecutar la aplicación en Windows:
+2. Crear en MySQL la base de datos indicada en `spring.datasource.url` dentro de
+   `src/main/resources/application.properties` (actualmente, `yuliana_calzados3`).
+3. Seleccionar esa base de datos e importar `schema_yuliana_calzados.sql`.
+4. Configurar las credenciales de MySQL en `src/main/resources/application.properties`.
+5. Abrir una terminal en la carpeta del proyecto.
+6. Ejecutar la aplicación en Windows:
 
    ```powershell
    .\mvnw.cmd spring-boot:run
    ```
 
-6. Abrir el navegador y acceder a `http://localhost:8080/`.
+7. Abrir `http://localhost:8080/` en el navegador (no abrir los archivos de
+   `src/main/resources/templates` directamente; Thymeleaf debe procesarlos).
 
 ## Control de versiones
 

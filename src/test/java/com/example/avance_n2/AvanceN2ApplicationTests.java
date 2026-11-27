@@ -26,6 +26,16 @@ class AvanceN2ApplicationTests {
 	}
 
 	@Test
+	void homePageIsAvailableAtRootPath() throws Exception {
+		mockMvc.perform(get("/"))
+			.andExpect(status().isOk())
+			.andExpect(content().string(containsString(
+				"href=\"/css/styles.css\""
+			)))
+			.andExpect(content().string(containsString("Camina con confianza")));
+	}
+
+	@Test
 	void sellerAccountLinkReturnsToSalesView() throws Exception {
 		MockHttpSession session = new MockHttpSession();
 		session.setAttribute(

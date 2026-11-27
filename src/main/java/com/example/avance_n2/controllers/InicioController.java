@@ -16,7 +16,7 @@ public class InicioController {
         this.variacionRepository = variacionRepository;
     }
 
-    @GetMapping("/index")
+    @GetMapping({"/", "/index"})
     public String index(Model model) {
         model.addAttribute(
             "variaciones",
